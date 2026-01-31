@@ -1,0 +1,11 @@
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\bin\Debug\ReliefGoodsTrackingDesign_ADOREMOS.exe.config
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\bin\Debug\ReliefGoodsTrackingDesign_ADOREMOS.exe
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\bin\Debug\ReliefGoodsTrackingDesign_ADOREMOS.pdb
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.csproj.AssemblyReference.cache
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.Properties.Resources.resources
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.csproj.GenerateResource.cache
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.csproj.CoreCompileInputs.cache
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.exe
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.pdb
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.exe.config
+C:\Users\C302-13.C302-13\source\repos\ReliefGoodsTrackingDesign_ADOREMOS\ReliefGoodsTrackingDesign_ADOREMOS\obj\Debug\ReliefGoodsTrackingDesign_ADOREMOS.boxbox.resources
